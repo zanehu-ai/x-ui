@@ -12,7 +12,7 @@ import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '.
 import { Pagination } from './Pagination'
 
 /**
- * Legacy Column interface — backward-compatible with existing 818-gaming pages.
+ * Legacy Column interface — backward-compatible with existing admin table pages.
  * New pages can use TanStack ColumnDef directly via `columnDefs` prop.
  */
 export interface Column<T> {
@@ -24,7 +24,7 @@ export interface Column<T> {
 }
 
 export interface DataTableProps<T> {
-  /** Legacy column definitions (818-gaming format) */
+  /** Legacy column definitions */
   columns?: Column<T>[]
   /** TanStack Table column definitions (new format) */
   columnDefs?: ColumnDef<T, unknown>[]

@@ -9,7 +9,7 @@ export interface Tenant {
   code: string
   name: string
   displayName: string
-  /** 业务线，如 cargo / gaming / opcorbit-saas，避免使用具体租户名 */
+  /** 业务线标识，如 logistics / saas / commerce，避免使用具体租户名 */
   line: string
   domain?: string | null
   status?: string | number

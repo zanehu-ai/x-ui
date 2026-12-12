@@ -123,7 +123,7 @@ function DialogFooter({ className, ...props }: React.ComponentProps<'div'>) {
 }
 
 /**
- * Simple Dialog wrapper that matches the existing 818-gaming admin API:
+ * Simple Dialog wrapper providing a concise open/onClose/title API:
  * <SimpleDialog open={bool} onClose={fn} title="..." >content</SimpleDialog>
  */
 function SimpleDialog({

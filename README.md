@@ -5,6 +5,8 @@
 ![Exports: 123](https://img.shields.io/badge/exports-123_components-111111?style=flat)
 ![License: MIT](https://img.shields.io/badge/license-MIT-111111?style=flat)
 
+> **Status**: `@zanehu-ai/x-ui@0.2.0-rc.0` is a **frozen public snapshot** (MIT licensed) published on GitHub Packages under the `next` dist-tag. Browse the live component catalog at [ui.opcorbit.com](https://ui.opcorbit.com).
+
 <details>
 <summary>简体中文简介（点击展开）</summary>
 
@@ -133,7 +135,7 @@ palette variables and motion setting even when mounted outside that wrapper.
 Wrapper layout styles such as padding are not copied into portals. Arbitrary
 application-owned portals are outside this automatic propagation.
 
-Keep legacy product regions such as Cargo outside the provider in both the
+Keep legacy product regions outside the provider in both the
 React tree and the DOM. A plain nested wrapper does not stop CSS-variable
 inheritance, ancestor dark selectors, scoped motion or portal context. Theme
 shell regions with sibling providers sharing controlled appearance state; wrap
@@ -225,8 +227,8 @@ tag or registry write:
 ```bash
 npm run typecheck
 npm test
-mkdir -p /tmp/x-console-theme-package
-npm pack --pack-destination /tmp/x-console-theme-package
+mkdir -p /tmp/x-ui-theme-package
+npm pack --pack-destination /tmp/x-ui-theme-package
 ```
 
 The output is `zanehu-ai-x-ui-0.2.0-rc.0.tgz`. Consumer previews may install
@@ -237,8 +239,8 @@ this local verification.
 
 ## Opt-in detail and configuration presentation
 
-The `presentation` namespace provides reusable presentation blocks extracted
-from the X-core console. Use it for the existing Cargo and Game screen behavior:
+The `presentation` namespace provides reusable presentation blocks for detail
+and configuration screens:
 
 ```tsx
 import { presentation } from '@zanehu-ai/x-ui'
@@ -325,7 +327,7 @@ export function ConfigFieldGrid<T extends Record<string, unknown>>({ labels, ...
 }
 ```
 
-When adopting these blocks in Cargo detail or retained Game configuration screens,
+When adopting these blocks in detail or configuration screens,
 keep application auth, tenant selection, permission checks and API transport
 with the host.
 
@@ -337,7 +339,7 @@ contracts, including the unchanged root defaults, with Node's test runner.
 <details>
 <summary>Local package-name migration (compatibility repack from `@zanehu-ai/synapse-ui@0.1.8`)</summary>
 
-The `@zanehu-ai/x-ui` identity is published on GitHub Packages as the `0.2.0-rc.0` prerelease (`next` dist-tag); installing it requires npm authentication to `npm.pkg.github.com` with a GitHub token that has `read:packages`. Console uses the local `0.2.0-rc.0` candidate. Core and Cargo retain the released `0.1.8` implementation through an identity-only compatibility repack; this does not upgrade their UI or API behavior.
+The `@zanehu-ai/x-ui` identity is published on GitHub Packages as the `0.2.0-rc.0` prerelease (`next` dist-tag); installing it requires npm authentication to `npm.pkg.github.com` with a GitHub token that has `read:packages`. Existing `0.1.8` consumers can retain the released `0.1.8` implementation through an identity-only compatibility repack; this does not upgrade their UI or API behavior.
 
 ```bash
 node scripts/prepare-compat-package.mjs --destination /path/to/consumer/.local-packages
