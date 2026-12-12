@@ -10,7 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [0.2.0-rc.0] - 2026-10-13
 
-Release candidate for consumer validation. Tagged `v0.2.0-rc.0` and published
+Frozen public snapshot and release candidate for consumer validation. Tagged `v0.2.0-rc.0` and published
 to GitHub Packages (`npm.pkg.github.com`) under the `next` dist-tag; installing
 it requires npm authentication with a GitHub token that has `read:packages`.
 It is not on the public npm registry. A stable consumer release remains a
@@ -38,7 +38,7 @@ separate approval checkpoint.
 - Install the local `npm pack` artifact only for preview validation. Do not
   commit a machine-specific `file:` dependency; use an explicitly approved
   published version for a reproducible release installation.
-- Keep Cargo product content outside the provider in both the React tree and
+- Keep legacy unthemed product content outside the provider in both the React tree and
   the DOM. A plain nested wrapper does not reset inherited palette variables,
   dark selectors, motion rules or portal context. Theme shell regions with
   sibling providers that share controlled appearance state.
@@ -48,8 +48,8 @@ separate approval checkpoint.
 
 ## [0.1.8] - 2026-05-22
 
-First release under the `@zanehu-ai/synapse-ui` npm name after the package
-rename from `@techfitmaster/synapse-ui` (the latter remains at 0.1.6 and will
+First release under the `@zanehu-ai/synapse-ui` npm name following the
+organization scope rename (the prior `0.1.6` release is frozen and will
 not see further releases).
 
 ### Added
@@ -65,7 +65,7 @@ not see further releases).
   pick up this fix.
 - `SelectField` listbox testability + label association improvements.
 - Dialog / AlertDialog / Button styling consistency fixes.
-- Package renamed to `@zanehu-ai/synapse-ui` (was `@techfitmaster/synapse-ui`).
+- Package scoped under `@zanehu-ai/synapse-ui`.
 
 ### Fixed
 - Dist entrypoints node-resolvable.
@@ -73,7 +73,7 @@ not see further releases).
 
 ## [0.1.6]
 
-Last release under `@techfitmaster/synapse-ui`; no further updates planned.
+Earlier legacy-scoped release; frozen with no further updates planned.
 
 [0.1.8]: https://github.com/zanehu-ai/synapse-ui/releases/tag/v0.1.8
 [0.1.6]: https://github.com/zanehu-ai/synapse-ui/releases/tag/v0.1.6

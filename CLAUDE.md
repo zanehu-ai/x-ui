@@ -42,11 +42,11 @@ git push origin main --tags
 ```
 
 ## 消费方
-- 818-cargo admin/portal（`npm install @zanehu-ai/x-ui`）
+- 下游 React 应用（`npm install @zanehu-ai/x-ui`）
 - 未来所有前端产品
 
 ## 规范
 - 所有 UI 组件基于 Radix UI 原语 + shadcn/ui 模式
 - 导出必须通过 src/index.ts 统一管理
 - 版本通过 npm version + git tag 管理（语义版本）
-- 合并 main 需 Albert 审批
+- 合并 main 需维护者评审通过并满足 CI 门禁

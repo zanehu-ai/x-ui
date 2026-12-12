@@ -303,7 +303,7 @@ export function DocsPage({ initialSection = 'introduction' }) {
             <div><dt><code>theme / onThemeChange</code></dt><dd>Use controlled state when several regions should share one appearance setting.</dd></div>
             <div><dt><code>style</code></dt><dd>Override <code>--x-ui-*</code> palette variables. Library portals receive the resolved theme, palette and motion setting.</dd></div>
           </dl>
-          <p>Keep product regions that have not adopted the theme, including existing Cargo screens, outside the provider in both the React tree and the DOM. A nested plain wrapper does not isolate inherited styles.</p>
+          <p>Keep product regions that have not adopted the theme outside the provider in both the React tree and the DOM. A nested plain wrapper does not isolate inherited styles.</p>
         </section>
 
         <section className="docs-section" id="docs-motion" aria-labelledby="docs-motion-title">
@@ -348,7 +348,7 @@ export function QuietRegion() {
           <h2 id="docs-releases-title" tabIndex={-1}>Releases</h2>
           <dl className="docs-property-list">
             <div><dt>Historical synapse-ui 0.1.8</dt><dd>The published <code>@zanehu-ai/synapse-ui@0.1.8</code> consumer baseline remains unchanged. It does not include the new theme, feedback or <code>presentation</code> APIs. A package named <code>@zanehu-ai/x-ui@0.1.8</code> has not been published.</dd></div>
-            <div><dt>0.2.0-rc.0 · published prerelease</dt><dd><code>@zanehu-ai/x-ui@0.2.0-rc.0</code> was published on October 14, 2026. It is available through the <code>next</code> channel, with an exact version for reproducible installs. Library publication does not establish production acceptance for the consuming application.</dd></div>
+            <div><dt>0.2.0-rc.0 · frozen public snapshot</dt><dd><code>@zanehu-ai/x-ui@0.2.0-rc.0</code> is a frozen public snapshot published on October 14, 2026 via the <code>next</code> channel, with an exact version for reproducible installs. Library publication does not establish production acceptance for the consuming application.</dd></div>
           </dl>
           <p>Before adoption, select an approved published release, verify its exports and peer dependencies, then validate the consuming application. Keep existing product behavior and styles until that product explicitly adopts the new theme.</p>
           <a className="docs-source-link" href="https://github.com/zanehu-ai/x-ui/releases/tag/v0.2.0-rc.0">View the prerelease <ArrowUpRight size={14} aria-hidden="true" /></a>
